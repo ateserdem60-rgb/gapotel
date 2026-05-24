@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GAP OTEL | Midyat</title>
+    <meta
+      name="description"
+      content="Midyat taş mimarisinden ilham alan premium GAP OTEL deneyimi. Akçakaya Mah Atatürk Bulvarı No 46 Mardin/Midyat."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="GAP OTEL ana sayfa">
+        <span class="brand-mark">GAP</span>
+        <span>
+          <small class="brand-stars" aria-label="3 yıldız">★ ★ ★</small>
+          <strong>GAP OTEL</strong>
+          <small>Midyat / Mardin</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Ana menü">
+        <a href="#odalar">Odalar</a>
+        <a href="#deneyim">Deneyim</a>
+        <a href="#olanaklar">Olanaklar</a>
+        <a href="#konum">Konum</a>
+      </nav>
+
+      <a class="header-call" href="tel:+905335930247">0533 593 02 47</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" role="img" aria-label="Midyat taş mimarisi ve lüks otel avlusu"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Premium taş otel</p>
+          <h1 id="hero-title">GAP OTEL</h1>
+          <p class="hero-copy">
+            Midyat'ın özel taş işçiliğinden doğan ihtişamlı odalar, her şey dahil konfor,
+            kolay rezervasyon ve D955 kara yolu üzerinde ayrıcalıklı bir konaklama.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#rezervasyon">Rezervasyon Yap</a>
+            <a class="button glass" href="tel:+905335930247">Hemen Ara</a>
+          </div>
+        </div>
+
+        <form class="booking-panel" id="rezervasyon" aria-label="Hızlı rezervasyon formu">
+          <label>
+            Giriş
+            <input type="date" name="checkin" required />
+          </label>
+          <label>
+            Çıkış
+            <input type="date" name="checkout" required />
+          </label>
+          <label>
+            Misafir
+            <select name="guests">
+              <option>1 Misafir</option>
+              <option selected>2 Misafir</option>
+              <option>3 Misafir</option>
+              <option>4+ Misafir</option>
+            </select>
+          </label>
+          <label>
+            Oda
+            <select name="room">
+              <option>Deluxe Taş Oda</option>
+              <option>Premium Aile Süiti</option>
+              <option>King Teras Süit</option>
+            </select>
+          </label>
+          <label>
+            Ad Soyad
+            <input type="text" name="fullname" placeholder="Adınız soyadınız" required />
+          </label>
+          <label>
+            Telefon
+            <input type="tel" name="phone" placeholder="05xx xxx xx xx" required />
+          </label>
+          <label class="wide-field">
+            Not
+            <textarea name="note" rows="2" placeholder="Özel isteğiniz varsa yazın"></textarea>
+          </label>
+          <button type="submit">WhatsApp ile Rezervasyon</button>
+          <p class="booking-note" id="booking-note" aria-live="polite">Bilgileriniz WhatsApp mesajı olarak 0 (533) 593 02 47 numarasına hazırlanır.</p>
+        </form>
+      </section>
+
+      <section class="intro-section">
+        <div>
+          <p class="section-kicker">Midyat ruhu, butik lüks</p>
+          <h2>Taşın asaletiyle hazırlanmış konforlu bir konaklama</h2>
+        </div>
+        <p>
+          GAP OTEL, Akçakaya Mah Atatürk Bulvarı No 46 adresinde; Mardin Artuklu Üniversitesi
+          Midyat Meslek Yüksekokulu'na yürüme mesafesinde, Mor Gabriel Manastırı rotasına
+          yakın ve şehir geçişleri için pratik bir noktadadır.
+        </p>
+      </section>
+
+      <section class="signature-strip" aria-label="Öne çıkan özellikler">
+        <div><strong>Her şey dahil</strong><span>rahat konaklama</span></div>
+        <div><strong>Ücretsiz kahvaltı</strong><span>güne zengin başlangıç</span></div>
+        <div><strong>Ücretsiz otopark</strong><span>D955 üzerinde kolay erişim</span></div>
+        <div><strong>Wi-Fi</strong><span>tesis genelinde bağlantı</span></div>
+      </section>
+
+      <section class="split-section" id="odalar">
+        <div class="section-heading">
+          <p class="section-kicker">Odalar ve süitler</p>
+          <h2>Detaylı, lüks ve ferah yaşam alanları</h2>
+          <p>
+            Taş duvar dokusu, sıcak aydınlatma, geniş yataklar ve modern banyo detaylarıyla
+            her oda Midyat'ın tarihi atmosferini güncel konforla birleştirir.
+          </p>
+        </div>
+
+        <div class="room-grid">
+          <article class="room-card">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Midyat%20Boutique%20hotel%20in%202010%208373.jpg?width=1100"
+              alt="Midyat taş butik otel avlusu"
+            />
+            <div>
+              <span>2 kişi</span>
+              <h3>Deluxe Taş Oda</h3>
+              <p>Özel taş detayları, klima, hızlı Wi-Fi, zengin minibar ve rahat çalışma alanı.</p>
+              <a href="#rezervasyon">Seç</a>
+            </div>
+          </article>
+
+          <article class="room-card featured">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Kasr-i%20Nehroz%20Hotel%20Courtyard%20in%20Midyat.jpg?width=1100"
+              alt="Midyat taş otel iç avlusu"
+            />
+            <div>
+              <span>4 kişi</span>
+              <h3>Premium Aile Süiti</h3>
+              <p>Geniş oturma bölümü, aile konforu, ekstra depolama ve sessiz dinlenme alanı.</p>
+              <a href="#rezervasyon">Seç</a>
+            </div>
+          </article>
+
+          <article class="room-card">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Midyat%20Han%20turned%20into%20restaurant%20in%202010%208333.jpg?width=1100"
+              alt="Midyat taş han mimarisi"
+            />
+            <div>
+              <span>2 kişi</span>
+              <h3>King Teras Süit</h3>
+              <p>İhtişamlı yatak odası, özel teras hissi, premium tekstil ve zarif aydınlatma.</p>
+              <a href="#rezervasyon">Seç</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience" id="deneyim">
+        <div class="experience-image" role="img" aria-label="Midyat taş sokakları"></div>
+        <div class="experience-content">
+          <p class="section-kicker">Premium deneyim</p>
+          <h2>Gelişmiş servis, yerel karakter, sakin lüks</h2>
+          <div class="experience-list">
+            <p><strong>Restoran:</strong> Her şey dahil konseptte kahvaltı ve gün boyu seçkiler.</p>
+            <p><strong>Karşılama:</strong> Hızlı giriş, bagaj desteği ve oda yönlendirmesi.</p>
+            <p><strong>Ulaşım:</strong> D955 kara yolu üzerinde görünür ve kolay ulaşılır konum.</p>
+            <p><strong>Bakım:</strong> Çamaşır yıkama hizmeti ve günlük oda düzeni.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="amenities" id="olanaklar">
+        <div class="section-heading centered">
+          <p class="section-kicker">Olanaklar</p>
+          <h2>Konforu eksiksiz hissettiren ayrıntılar</h2>
+        </div>
+        <div class="amenity-grid">
+          <article><span>Wi-Fi</span><strong>Ücretsiz kablosuz bağlantı</strong></article>
+          <article><span>Kahvaltı</span><strong>Ücretsiz ve zengin açık büfe</strong></article>
+          <article><span>Otopark</span><strong>Tesis yanında ücretsiz park alanı</strong></article>
+          <article><span>Erişim</span><strong>Engellilere uygun kullanım</strong></article>
+          <article><span>Klima</span><strong>Odaların tamamında iklimlendirme</strong></article>
+          <article><span>Çamaşır</span><strong>Pratik yıkama ve bakım hizmeti</strong></article>
+        </div>
+      </section>
+
+      <section class="map-explorer" aria-labelledby="map-title">
+        <div class="map-copy">
+          <p class="section-kicker">Canli konum</p>
+          <h2 id="map-title">Oteli Google Maps uzerinden gorun</h2>
+          <p>
+            Harita uzerinde Akcakaya Stone Palace Hotel konumunu, D955 kara yolu baglantisini
+            ve Midyat cevresindeki onemli duraklari dokunarak inceleyin.
+          </p>
+        </div>
+
+        <div class="map-shell">
+          <div class="map-toolbar" aria-label="Haritada gezilecek yerler">
+            <button class="map-place is-active" type="button" data-map-query="GAP OTEL Akcakaya Mah Ataturk Bulvari No 46 Mardin Midyat">
+              Otel
+            </button>
+            <button class="map-place" type="button" data-map-query="Mardin Artuklu Universitesi Midyat Meslek Yuksekokulu">
+              Universite
+            </button>
+            <button class="map-place" type="button" data-map-query="Mor Gabriel Monastery Midyat Mardin">
+              Mor Gabriel
+            </button>
+            <button class="map-place" type="button" data-map-query="Midyat Eski Kent Mardin">
+              Eski Midyat
+            </button>
+          </div>
+
+          <iframe
+            id="hotel-map"
+            title="GAP OTEL Google Maps konumu"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=GAP%20OTEL%20Akcakaya%20Mah%20Ataturk%20Bulvari%20No%2046%20Mardin%20Midyat&output=embed"
+          ></iframe>
+
+          <div class="map-actions">
+            <a class="button primary" id="open-google-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=GAP%20OTEL%20Akcakaya%20Mah%20Ataturk%20Bulvari%20No%2046%20Mardin%20Midyat">
+              Google Maps'te Ac
+            </a>
+            <a class="button outline" href="tel:+905335930247">Yol Tarifi Icin Ara</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="location" id="konum">
+        <div>
+          <p class="section-kicker">Konum</p>
+          <h2>Akçakaya Mah Atatürk Bulvarı No 46</h2>
+          <p>
+            Mardin/Midyat. D955 kara yolu üzerinde; Midyat Meslek Yüksekokulu'na
+            yaklaşık 11 dakikalık yürüme mesafesinde, Mor Hobil - Mor Gabriel Manastırı
+            güzergahına yakın.
+          </p>
+          <div class="contact-row">
+            <a class="button primary" href="tel:+905335930247">0533 593 02 47</a>
+            <a class="button outline" href="mailto:midyatgapotel@hotmail.com">E-Posta Gonder</a>
+            <a class="button outline" href="https://www.google.com/maps/search/?api=1&query=GAP%20OTEL%20Ak%C3%A7akaya%20Mah%20Atat%C3%BCrk%20Bulvar%C4%B1%20No%2046%20Mardin%20Midyat">Haritada Aç</a>
+          </div>
+        </div>
+        <div class="map-card">
+          <span>Midyat / Mardin</span>
+          <strong>GAP OTEL</strong>
+          <p>Akçakaya Mah Atatürk Bulvarı No 46. Telefon: 0 (533) 593 02 47. E-Mail: midyatgapotel@hotmail.com</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>GAP OTEL</strong>
+        <p>Midyat taşlarından özel yapım premium otel.</p>
+        <small class="image-credit">Görseller: Wikimedia Commons Midyat ve Mardin arşivleri.</small>
+      </div>
+      <a href="#rezervasyon">Rezervasyon</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

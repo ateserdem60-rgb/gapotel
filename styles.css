@@ -1,0 +1,719 @@
+:root {
+  --ink: #211a13;
+  --muted: #756755;
+  --stone: #efe2cc;
+  --ivory: #fff8ec;
+  --gold: #b88642;
+  --gold-dark: #775024;
+  --copper: #9a5b35;
+  --sage: #65735f;
+  --night: #2b2118;
+  --line: rgba(26, 24, 21, 0.14);
+  --shadow: 0 24px 70px rgba(30, 24, 18, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 18% 12%, rgba(184, 134, 66, 0.12), transparent 28%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.36) 25%, transparent 25%) 0 0 / 24px 24px,
+    var(--ivory);
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px clamp(18px, 4vw, 56px);
+  color: white;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0));
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 210px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.brand strong,
+.brand small {
+  display: block;
+}
+
+.brand small {
+  margin-top: 2px;
+  color: rgba(255, 255, 255, 0.74);
+  font-size: 12px;
+}
+
+.brand .brand-stars {
+  margin: 0 0 4px;
+  color: var(--gold);
+  font-size: 11px;
+  line-height: 1;
+}
+
+.main-nav {
+  display: flex;
+  gap: clamp(14px, 2.5vw, 34px);
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 14px;
+}
+
+.header-call {
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.1);
+  font-weight: 700;
+}
+
+.hero {
+  position: relative;
+  min-height: 94vh;
+  display: grid;
+  align-items: end;
+  padding: 120px clamp(18px, 5vw, 72px) 34px;
+  overflow: hidden;
+}
+
+.hero-media,
+.hero-shade {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-media {
+  background:
+    linear-gradient(90deg, rgba(32, 22, 13, 0.56), rgba(32, 22, 13, 0.16)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Panoramic%20View%20of%20Midyat.jpg?width=2200") center/cover;
+  transform: scale(1.02);
+}
+
+.hero-shade {
+  background: linear-gradient(to top, rgba(20, 16, 12, 0.82) 0%, rgba(20, 16, 12, 0.05) 56%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 840px;
+  color: white;
+  padding-bottom: 210px;
+}
+
+.eyebrow,
+.section-kicker {
+  margin: 0 0 14px;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 18px;
+  max-width: 760px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(48px, 8vw, 94px);
+  line-height: 0.94;
+  letter-spacing: 0;
+}
+
+h2 {
+  margin-bottom: 18px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 5vw, 58px);
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+h3 {
+  margin-bottom: 10px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+}
+
+.hero-copy {
+  max-width: 640px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: clamp(17px, 2vw, 22px);
+  line-height: 1.55;
+}
+
+.hero-actions,
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.button,
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 14px 20px;
+  border: 0;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary,
+button {
+  color: white;
+  background: linear-gradient(135deg, var(--gold), var(--copper));
+}
+
+.glass {
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.outline {
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: transparent;
+}
+
+.booking-panel {
+  position: absolute;
+  left: clamp(18px, 5vw, 72px);
+  right: clamp(18px, 5vw, 72px);
+  bottom: 34px;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) auto;
+  gap: 12px;
+  align-items: end;
+  padding: 18px;
+  background: rgba(255, 250, 241, 0.95);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.booking-panel label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--line);
+  padding: 0 12px;
+  color: var(--ink);
+  background: white;
+  font: inherit;
+}
+
+textarea {
+  min-height: 70px;
+  padding-top: 12px;
+  resize: vertical;
+}
+
+.wide-field {
+  grid-column: span 2;
+}
+
+.booking-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.intro-section,
+.split-section,
+.amenities,
+.map-explorer,
+.location {
+  padding: clamp(58px, 8vw, 110px) clamp(18px, 5vw, 72px);
+}
+
+.intro-section {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(280px, 0.75fr);
+  gap: clamp(28px, 7vw, 86px);
+  align-items: end;
+  background:
+    linear-gradient(rgba(239, 226, 204, 0.94), rgba(239, 226, 204, 0.94)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Mardin%2C%20Midyat.jpg?width=1400") center/cover;
+}
+
+.intro-section p,
+.section-heading p,
+.experience-content p,
+.location p,
+.site-footer p {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.signature-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: white;
+}
+
+.signature-strip div {
+  min-height: 118px;
+  padding: 26px clamp(18px, 3vw, 42px);
+  border-right: 1px solid var(--line);
+}
+
+.signature-strip div:last-child {
+  border-right: 0;
+}
+
+.signature-strip strong,
+.signature-strip span {
+  display: block;
+}
+
+.signature-strip strong {
+  margin-bottom: 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+}
+
+.signature-strip span {
+  color: var(--muted);
+}
+
+.section-heading {
+  max-width: 800px;
+  margin-bottom: 34px;
+}
+
+.centered {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.room-card {
+  background: white;
+  box-shadow: 0 18px 44px rgba(40, 31, 22, 0.1);
+}
+
+.room-card.featured {
+  transform: translateY(-22px);
+}
+
+.room-card img {
+  aspect-ratio: 1.1;
+  height: auto;
+  object-fit: cover;
+}
+
+.room-card div {
+  padding: 24px;
+}
+
+.room-card span {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--gold-dark);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.room-card p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.room-card a {
+  color: var(--gold-dark);
+  font-weight: 800;
+}
+
+.experience {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.9fr) minmax(300px, 1fr);
+  background: var(--night);
+  color: white;
+}
+
+.experience-image {
+  min-height: 620px;
+  background:
+    linear-gradient(rgba(45, 32, 20, 0.08), rgba(45, 32, 20, 0.08)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Eski%20Midyat.jpg?width=1500") center/cover;
+}
+
+.experience-content {
+  display: grid;
+  align-content: center;
+  padding: clamp(44px, 7vw, 92px);
+}
+
+.experience-content p {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.experience-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.experience-list p {
+  margin: 0;
+  padding: 18px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.experience-list strong {
+  color: white;
+}
+
+.amenities {
+  background:
+    linear-gradient(rgba(251, 247, 237, 0.9), rgba(251, 247, 237, 0.9)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Midyat%20%282013%29%2001.JPG?width=1400") center/cover fixed;
+}
+
+.map-explorer {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.55fr) minmax(320px, 1fr);
+  gap: clamp(24px, 5vw, 60px);
+  align-items: start;
+  background:
+    linear-gradient(rgba(239, 226, 204, 0.92), rgba(239, 226, 204, 0.92)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Midyat%201330480%201330503%2024%20images%20panoramic%20nevit.jpg?width=1800") center/cover;
+}
+
+.map-copy {
+  position: sticky;
+  top: 96px;
+}
+
+.map-copy p {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.map-shell {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+.map-toolbar {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 14px;
+  border-bottom: 1px solid var(--line);
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.map-place {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: #fbf7ed;
+  font-size: 14px;
+  scroll-snap-align: start;
+}
+
+.map-place.is-active {
+  color: white;
+  border-color: transparent;
+  background: var(--sage);
+}
+
+.map-shell iframe {
+  display: block;
+  width: 100%;
+  height: min(62vh, 560px);
+  min-height: 380px;
+  border: 0;
+}
+
+.map-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.amenity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.amenity-grid article {
+  min-height: 140px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  background: white;
+}
+
+.amenity-grid span {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--sage);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.amenity-grid strong {
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.location {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 460px);
+  gap: 32px;
+  align-items: stretch;
+  background: white;
+}
+
+.map-card {
+  display: grid;
+  align-content: end;
+  min-height: 360px;
+  padding: 34px;
+  color: white;
+  background:
+    linear-gradient(to top, rgba(0, 0, 0, 0.74), rgba(0, 0, 0, 0.08)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Mardin%20-%20Midyat.jpg?width=1100") center/cover;
+}
+
+.map-card span {
+  color: rgba(255, 255, 255, 0.76);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.map-card strong {
+  margin: 10px 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+}
+
+.map-card p {
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 30px clamp(18px, 5vw, 72px);
+  color: white;
+  background: var(--night);
+}
+
+.site-footer p {
+  margin: 6px 0 0;
+  color: rgba(255, 255, 255, 0.66);
+}
+
+.image-credit {
+  display: block;
+  margin-top: 8px;
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 12px;
+}
+
+.site-footer a {
+  color: var(--gold);
+  font-weight: 800;
+}
+
+@media (max-width: 980px) {
+  .main-nav {
+    display: none;
+  }
+
+  .booking-panel {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: -170px;
+  }
+
+  .booking-panel button {
+    grid-column: 1 / -1;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-content {
+    padding-bottom: 210px;
+  }
+
+  .intro-section,
+  .experience,
+  .map-explorer,
+  .location {
+    grid-template-columns: 1fr;
+  }
+
+  .map-copy {
+    position: static;
+  }
+
+  .signature-strip,
+  .room-grid,
+  .amenity-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .room-card.featured {
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    align-items: flex-start;
+    padding: 12px 14px;
+  }
+
+  .brand {
+    min-width: 0;
+  }
+
+  .brand strong {
+    font-size: 14px;
+  }
+
+  .header-call {
+    padding: 10px 11px;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 108px 14px 26px;
+  }
+
+  h1 {
+    font-size: 46px;
+  }
+
+  .hero-content {
+    padding-bottom: 188px;
+  }
+
+  .booking-panel,
+  .signature-strip,
+  .room-grid,
+  .amenity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-panel {
+    padding: 14px;
+  }
+
+  .signature-strip div {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .experience-image {
+    min-height: 360px;
+  }
+
+  .map-shell iframe {
+    height: 68vh;
+    min-height: 420px;
+  }
+
+  .map-actions .button {
+    width: 100%;
+  }
+
+  .wide-field {
+    grid-column: 1;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
